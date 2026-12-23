@@ -1,5 +1,7 @@
 # Heartbeat classification that is tested on new patients
 
+[![tests](https://github.com/andriishemshur/ecg-heartbeat-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/andriishemshur/ecg-heartbeat-classifier/actions/workflows/tests.yml)
+
 Classifies ECG beats as **normal (N)**, **supraventricular ectopic (S)** or **ventricular ectopic (V)**, following the AAMI classes.
 The model is trained on one group of patients and tested on others, then on a second database. Beats it is unsure about go to a human.
 
