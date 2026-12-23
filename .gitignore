@@ -1,0 +1,34 @@
+# data: never in git, fetch it with `python -m ecg.download`
+data/
+*.dat
+*.hea
+*.atr
+*.xws
+
+# generated: the demo page embeds ECG excerpts, mlruns holds run logs
+demo/
+mlruns/
+mlflow.db
+
+# models, caches, checkpoints
+models/
+checkpoints/
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.pt
+*.ckpt
+*.onnx
+
+# secrets
+.env
+.env.*
+
+# tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
