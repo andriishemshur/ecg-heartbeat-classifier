@@ -2,6 +2,7 @@
 name = "ecg"
 version = "0.1.0"
 description = "Inter-patient AAMI heartbeat classification on public ECG data, with an external test and referral of uncertain beats"
+license = "MIT"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "wfdb>=6.3",

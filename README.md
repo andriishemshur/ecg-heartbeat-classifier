@@ -79,3 +79,7 @@ The demo page ([screenshot](reports/figures/demo.jpg)) contains ECG excerpts, so
 * [`METHODS.md`](METHODS.md): detector, HRV, side experiments and references
 * [`MODEL_CARD.md`](MODEL_CARD.md): intended use and limits on one page
 * [`reports/`](reports): generated tables. Each names the command that rebuilds it.
+
+## License
+
+Code: [MIT](LICENSE). The PhysioNet databases are not included and have their own license (ODC-By 1.0); references are in [`METHODS.md`](METHODS.md#data-and-references).
